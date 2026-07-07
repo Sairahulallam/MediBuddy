@@ -1,0 +1,15 @@
+<resources>
+    <!-- Add this line if missing -->
+    <string name="app_name">MediBuddy</string>
+
+    <!-- Keep your existing arrays and strings -->
+    <string-array name="disease_array">
+        <item>Select Disease</item>
+        <item>Diabetes</item>
+        <item>Blood Pressure</item>
+        <item>Piles</item>
+        <item>General</item>
+    </string-array>
+
+    <!-- Add any other strings you need -->
+</resources>
